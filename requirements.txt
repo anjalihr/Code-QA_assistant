@@ -1,0 +1,11 @@
+# CPU-only PyTorch on Linux (Streamlit Cloud); on macOS pip falls back to the normal wheel.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers>=3.0
+chromadb>=0.5
+rank-bm25>=0.2.2
+groq>=0.11
+streamlit>=1.40
+python-dotenv>=1.0
+numpy
+pytest>=8.0
