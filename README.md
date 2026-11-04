@@ -47,13 +47,12 @@ python -m scripts.check_llm # to verify if the LLM's working
 
 ```
 ## Screenshots
-## Screenshots
 
-!(screenshots/1.png)
+![](screenshots/1.png)
 
-!(screenshots/2.png)
+![](screenshots/2.png)
 
-!(screenshots/3.png)
+![](screenshots/3.png)
 
 ## Limitations / future work
 
